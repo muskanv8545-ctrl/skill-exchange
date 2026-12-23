@@ -1,7 +1,9 @@
 from sqlalchemy import create_engine
 from sqlalchemy.orm import declarative_base, sessionmaker
-import os
 from dotenv import load_dotenv
+import os
+
+
 
 load_dotenv()
 
@@ -16,11 +18,11 @@ sessionlocal = sessionmaker(
 
 )
 
-base = declarative_base()
+Base = declarative_base()
 
-"""
-- create_engine() – connects Python to MySQL.
-- SessionLocal – creates database sessions.
-- Base – parent class for database models.
-- load_dotenv() – loads environment variables from .env.
+""" 
+- create_engine() - connects Python to MySQL.
+- SessionLocal - creates database sessions.
+- Base - parent class for database models.
+- load_dotenv() - loads environment variables from .env.
 """
